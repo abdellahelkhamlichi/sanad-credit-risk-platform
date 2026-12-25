@@ -1,0 +1,94 @@
+{
+ "by_year": [
+  {
+   "as_of": "2015-06-30",
+   "logloss_global": 0.05625349541,
+   "logloss_segment": 0.0560284934,
+   "dollar_error_global": 0.0364892725,
+   "dollar_error_segment": 0.09463875563
+  },
+  {
+   "as_of": "2016-06-30",
+   "logloss_global": 0.05462939415,
+   "logloss_segment": 0.05467196092,
+   "dollar_error_global": 0.2395871711,
+   "dollar_error_segment": 0.2868772806
+  },
+  {
+   "as_of": "2017-06-30",
+   "logloss_global": 0.06159618537,
+   "logloss_segment": 0.06120767559,
+   "dollar_error_global": 0.2450215299,
+   "dollar_error_segment": 0.04443428566
+  },
+  {
+   "as_of": "2018-06-30",
+   "logloss_global": 0.06769294326,
+   "logloss_segment": 0.06788243969,
+   "dollar_error_global": 0.1389471831,
+   "dollar_error_segment": 0.3863638014
+  },
+  {
+   "as_of": "2019-06-30",
+   "logloss_global": 0.05794890732,
+   "logloss_segment": 0.05803473823,
+   "dollar_error_global": 0.3858647678,
+   "dollar_error_segment": 0.4662325861
+  },
+  {
+   "as_of": "2020-06-30",
+   "logloss_global": 0.04944041705,
+   "logloss_segment": 0.04960761335,
+   "dollar_error_global": 0.06982060037,
+   "dollar_error_segment": 0.120842793
+  },
+  {
+   "as_of": "2021-06-30",
+   "logloss_global": 0.07845054092,
+   "logloss_segment": 0.07865657619,
+   "dollar_error_global": 0.2476792787,
+   "dollar_error_segment": 0.1905105608
+  },
+  {
+   "as_of": "2022-06-30",
+   "logloss_global": 0.06626129184,
+   "logloss_segment": 0.06725460885,
+   "dollar_error_global": 0.3667338842,
+   "dollar_error_segment": 0.0472980823
+  },
+  {
+   "as_of": "2023-06-30",
+   "logloss_global": 0.06539309101,
+   "logloss_segment": 0.06526455108,
+   "dollar_error_global": 0.1461385497,
+   "dollar_error_segment": 0.01631477087
+  },
+  {
+   "as_of": "2024-06-30",
+   "logloss_global": 0.07545313206,
+   "logloss_segment": 0.07571274639,
+   "dollar_error_global": 0.06184569588,
+   "dollar_error_segment": 0.006914461962
+  },
+  {
+   "as_of": "2025-06-30",
+   "logloss_global": 0.07844875232,
+   "logloss_segment": 0.07617655658,
+   "dollar_error_global": 0.4285848784,
+   "dollar_error_segment": 0.1910889034
+  }
+ ],
+ "chosen_on_2015_2019": {
+  "logloss_global": 0.0596241851,
+  "logloss_segment": 0.05956506157,
+  "dollar_error_global": 0.2091819849,
+  "dollar_error_segment": 0.2557093419
+ },
+ "later_years": {
+  "logloss_global": 0.06890787087,
+  "logloss_segment": 0.06877877541,
+  "dollar_error_global": 0.2201338146,
+  "dollar_error_segment": 0.09549492871
+ },
+ "adopted": false
+}

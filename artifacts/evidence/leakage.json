@@ -1,0 +1,36 @@
+{
+ "evidence": {
+  "whole_years": {
+   "n": 260512,
+   "rate": 0.008421876919
+  },
+  "odd_terms": {
+   "n": 62080,
+   "rate": 0.3268524485
+  },
+  "charged_off_after_recorded_maturity": 0.4127610831
+ },
+ "out_of_time": [
+  {
+   "as_of": "2019-06-30",
+   "honest": 0.7046943835,
+   "leaky": 0.9630295897
+  },
+  {
+   "as_of": "2022-06-30",
+   "honest": 0.7386843902,
+   "leaky": 0.9598699137
+  },
+  {
+   "as_of": "2024-06-30",
+   "honest": 0.7400407642,
+   "leaky": 0.959507949
+  }
+ ],
+ "tutorial": {
+  "without_term": 0.6568528377,
+  "with_term": 0.9522571516
+ },
+ "mean_honest": 0.7278065126,
+ "mean_leaky": 0.9608024842
+}

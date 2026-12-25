@@ -1,0 +1,117 @@
+{
+ "stats": {
+  "raw_rows": 817241,
+  "loans": 795262,
+  "first_approval": "2009-10-01",
+  "last_approval": "2026-06-25",
+  "charge_offs": 41031,
+  "paid_in_full": 462340,
+  "live": 291891
+ },
+ "checks": [
+  {
+   "rule": "approval date present",
+   "bad_rows": 0,
+   "share": 0.0,
+   "tolerated": 0,
+   "passed": true,
+   "blocking": true
+  },
+  {
+   "rule": "exit after approval",
+   "bad_rows": 0,
+   "share": 0.0,
+   "tolerated": 0,
+   "passed": true,
+   "blocking": true
+  },
+  {
+   "rule": "exit not after extract date",
+   "bad_rows": 0,
+   "share": 0.0,
+   "tolerated": 0,
+   "passed": true,
+   "blocking": true
+  },
+  {
+   "rule": "resolved loans have an exit date",
+   "bad_rows": 0,
+   "share": 0.0,
+   "tolerated": 0,
+   "passed": true,
+   "blocking": true
+  },
+  {
+   "rule": "live loans have no exit date",
+   "bad_rows": 0,
+   "share": 0.0,
+   "tolerated": 0,
+   "passed": true,
+   "blocking": true
+  },
+  {
+   "rule": "amount within the 7(a) legal range (<= $5M)",
+   "bad_rows": 0,
+   "share": 0.0,
+   "tolerated": 0,
+   "passed": true,
+   "blocking": true
+  },
+  {
+   "rule": "guarantee share between 0 and 100%",
+   "bad_rows": 0,
+   "share": 0.0,
+   "tolerated": 0.001,
+   "passed": true,
+   "blocking": true
+  },
+  {
+   "rule": "known outcome code",
+   "bad_rows": 0,
+   "share": 0.0,
+   "tolerated": 0,
+   "passed": true,
+   "blocking": true
+  },
+  {
+   "rule": "charge-off amount recorded",
+   "bad_rows": 1,
+   "share": 1.257447231e-06,
+   "tolerated": 0.001,
+   "passed": true,
+   "blocking": true
+  },
+  {
+   "rule": "charge-off not above 150% of approval",
+   "bad_rows": 403,
+   "share": 0.0005067512342,
+   "tolerated": 0.001,
+   "passed": true,
+   "blocking": false
+  },
+  {
+   "rule": "sector known",
+   "bad_rows": 169,
+   "share": 0.0002125085821,
+   "tolerated": 0.01,
+   "passed": true,
+   "blocking": false
+  },
+  {
+   "rule": "business age answered",
+   "bad_rows": 47787,
+   "share": 0.06008963084,
+   "tolerated": 0.1,
+   "passed": true,
+   "blocking": false
+  },
+  {
+   "rule": "recorded term is a whole number of years",
+   "bad_rows": 131778,
+   "share": 0.1657038812,
+   "tolerated": 0.05,
+   "passed": false,
+   "blocking": false
+  }
+ ]
+}

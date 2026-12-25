@@ -1,0 +1,20 @@
+{
+ "as_of": "2025-06-30",
+ "by_stage": [
+  {
+   "stage": 1,
+   "loans": 236262,
+   "charge_offs": 2915,
+   "rate": 0.01233799765,
+   "predicted": 0.009554968851
+  },
+  {
+   "stage": 2,
+   "loans": 56230,
+   "charge_offs": 2051,
+   "rate": 0.03647519118,
+   "predicted": 0.03110224086
+  }
+ ],
+ "capture": 0.4130084575
+}

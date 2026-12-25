@@ -1,0 +1,5 @@
+.git
+data/raw
+artifacts/warehouse.duckdb
+artifacts/ecl_book.parquet
+**/__pycache__

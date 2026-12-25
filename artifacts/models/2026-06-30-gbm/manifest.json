@@ -1,0 +1,43 @@
+{
+ "version": "2026-06-30-gbm",
+ "created": "2026-12-25T00:33:25+00:00",
+ "bundle_sha256": "b7f578e367469769ed3a9ad59fbfa1f7891709430aa8521e649c16c54da3d221",
+ "source": {
+  "panel_fy2010_2019.parquet": "ff92f8dbdb03867267ddfb0037e0ac3ed140e6b22604723c0873b89832087a1b",
+  "panel_fy2020_present.parquet": "8d121c33b49df0e0088e7aee52d58378f3726260fc21be172501972aafb0a75a"
+ },
+ "config_sha256": "e185e91e4a777f68ff9ace56fa5b13e2ba58a765b3c7ea357544868e5038e5d5",
+ "evidence": {
+  "champion": "gbm",
+  "decision": {
+   "mean_auc_gain": 0.021497556388295282,
+   "share_years_won": 0.9090909090909091,
+   "rule": {
+    "min_mean_auc_gain": 0.01,
+    "min_share_of_years_won": 0.8
+   },
+   "champion": "gbm"
+  },
+  "last_year": {
+   "n": 292492,
+   "events": 4966,
+   "observed": 0.016978242139955965,
+   "predicted": 0.013697314983461013,
+   "auc": 0.770275253035724,
+   "ks": 0.4219161028072423,
+   "capture10": 0.3139347563431333,
+   "brier_skill": 0.014244495929993994,
+   "ae": 1.2395306788561515,
+   "ae_low": 1.2052928766277289,
+   "ae_high": 1.274494373912819
+  },
+  "monitoring": {
+   "actual": 4969,
+   "expected": 4046.3209566598907,
+   "ratio": 1.2280291289848029,
+   "low": 1.1941191878057018,
+   "high": 1.2626577922452074,
+   "status": "under-predicting"
+  }
+ }
+}

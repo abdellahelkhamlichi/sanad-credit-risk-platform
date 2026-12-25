@@ -1,0 +1,58 @@
+# Every threshold and assumption used by the platform lives here.
+paths:
+  raw: data/raw
+  reference: data/reference
+  warehouse: artifacts/warehouse.duckdb
+  artifacts: artifacts
+
+source:
+  # MIT-licensed harmonised copy of the public-domain SBA 7(a) FOIA extract (as of 2026-06-30), pinned by commit.
+  base_url: https://raw.githubusercontent.com/matthewgg22/SBA/1df2cc3048799174ab4013657d05d51a68cd3c5e/data
+  files:
+    panel_fy2010_2019.parquet: ff92f8dbdb03867267ddfb0037e0ac3ed140e6b22604723c0873b89832087a1b
+    panel_fy2020_present.parquet: 8d121c33b49df0e0088e7aee52d58378f3726260fc21be172501972aafb0a75a
+
+data_as_of: "2026-06-30"
+seed: 42
+
+features:
+  smr_prior_events: 20        # shrinkage: segment rates are pulled to the portfolio rate by this many expected events
+  smr_window_months: 12
+  smr_naics_window_months: 36
+
+pd:
+  first_snapshot: "2011-06-30"
+  backtest_dates: ["2015-06-30", "2016-06-30", "2017-06-30", "2018-06-30", "2019-06-30", "2020-06-30",
+                   "2021-06-30", "2022-06-30", "2023-06-30", "2024-06-30", "2025-06-30"]
+  good_sampling_rate: 0.10    # non-events kept in training, re-weighted by 1/rate
+  promotion:                  # the challenger replaces the scorecard only if all of these hold
+    min_mean_auc_gain: 0.01
+    min_share_of_years_won: 0.8
+
+severity:
+  test_from: "2023-07-01"
+
+macro:
+  unemployment_lag_quarters: 1    # best fit on 2001-2011 among lags that are already published
+  excluded_quarters: ["2020Q2", "2022Q1"]     # CARES Act: SBA paid borrowers' instalments, charge-offs decoupled from the economy
+  mean_reversion_quarters: 12
+
+ifrs9:
+  sicr:
+    relative_increase: 1.5    # PD today / PD expected at origination for the same loan age
+    absolute_increase: 0.005
+    pd_backstop: 0.03
+  stage3_months_past_maturity: 3
+  discount_margin: 0.0275     # 7(a) loans are mostly variable rate: prime + margin (assumption, rate not in the data)
+  chargeoff_lag_quarters: 4   # charge-off can be booked after contractual maturity
+
+scenarios:                    # unemployment path in % by quarter after the reporting date; last value holds, then reverts
+  upside:   {weight: 0.10, unemployment: [4.1, 4.0, 3.9, 3.8, 3.7, 3.7, 3.7, 3.7]}
+  baseline: {weight: 0.50, unemployment: [4.2, 4.2, 4.2, 4.2, 4.2, 4.2, 4.2, 4.2]}
+  adverse:  {weight: 0.30, unemployment: [4.6, 5.1, 5.6, 6.1, 6.4, 6.5, 6.5, 6.3]}
+  severe:   {weight: 0.10, unemployment: [5.2, 6.4, 7.6, 8.7, 9.4, 9.8, 10.0, 9.8]}
+
+monitoring:
+  psi_warning: 0.10
+  psi_alert: 0.25
+  ae_confidence: 0.95         # Poisson interval on actual / expected charge-offs

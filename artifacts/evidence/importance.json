@@ -1,0 +1,16 @@
+{
+ "age_months": 0.2319687193,
+ "log_amount": 0.1953995766,
+ "smr_vintage": 0.1175529168,
+ "smr_program": 0.1108607414,
+ "smr_naics4": 0.08690992623,
+ "smr_state": 0.07507455319,
+ "prime_change": 0.03586006193,
+ "business_age": 0.03377379938,
+ "program": 0.0275943222,
+ "sector": 0.02482784873,
+ "guarantee_pct": 0.02366959332,
+ "smr_sector": 0.01566349277,
+ "log_jobs": 0.01322692454,
+ "franchise": 0.007617523681
+}

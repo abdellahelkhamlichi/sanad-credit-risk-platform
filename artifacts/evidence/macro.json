@@ -1,0 +1,631 @@
+{
+ "satellite": {
+  "beta": 0.3461658525,
+  "se": 0.05954561748,
+  "lag": 1,
+  "r2": 0.537649357,
+  "n": 44,
+  "recent_beta": 0.0001449215413,
+  "recent_se": 0.02226930796,
+  "durbin_watson": 0.2680645526
+ },
+ "test": {
+  "n": 42,
+  "mae_persistence": 0.18173397,
+  "mae_with_unemployment": 0.2466512239
+ },
+ "index": [
+  {
+   "quarter": "2001Q1",
+   "index": 0.2744569867,
+   "unemployment": 4.233333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2001Q2",
+   "index": 0.2797224683,
+   "unemployment": 4.4,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2001Q3",
+   "index": 0.3287614184,
+   "unemployment": 4.833333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2001Q4",
+   "index": 0.2137012982,
+   "unemployment": 5.5,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2002Q1",
+   "index": 0.2869211683,
+   "unemployment": 5.7,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2002Q2",
+   "index": 0.3396071312,
+   "unemployment": 5.833333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2002Q3",
+   "index": 0.4101155395,
+   "unemployment": 5.733333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2002Q4",
+   "index": 0.2322543513,
+   "unemployment": 5.866666667,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2003Q1",
+   "index": 0.3787994233,
+   "unemployment": 5.866666667,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2003Q2",
+   "index": 0.350608974,
+   "unemployment": 6.133333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2003Q3",
+   "index": 0.4010611334,
+   "unemployment": 6.133333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2003Q4",
+   "index": 0.2442363931,
+   "unemployment": 5.833333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2004Q1",
+   "index": 0.2975847965,
+   "unemployment": 5.7,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2004Q2",
+   "index": 0.2275362978,
+   "unemployment": 5.6,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2004Q3",
+   "index": 0.2455565277,
+   "unemployment": 5.433333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2004Q4",
+   "index": 0.08751861807,
+   "unemployment": 5.433333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2005Q1",
+   "index": 0.1874276759,
+   "unemployment": 5.3,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2005Q2",
+   "index": 0.2055408202,
+   "unemployment": 5.1,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2005Q3",
+   "index": 0.3893784114,
+   "unemployment": 4.966666667,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2005Q4",
+   "index": 0.3594440115,
+   "unemployment": 4.966666667,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2006Q1",
+   "index": 0.5449484966,
+   "unemployment": 4.733333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2006Q2",
+   "index": 1.406485965,
+   "unemployment": 4.633333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2006Q3",
+   "index": 1.130865185,
+   "unemployment": 4.633333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2006Q4",
+   "index": 0.5227362284,
+   "unemployment": 4.433333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2007Q1",
+   "index": 0.4194265638,
+   "unemployment": 4.5,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2007Q2",
+   "index": 0.5670006864,
+   "unemployment": 4.5,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2007Q3",
+   "index": 0.4972837406,
+   "unemployment": 4.666666667,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2007Q4",
+   "index": 0.6248954364,
+   "unemployment": 4.8,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2008Q1",
+   "index": 0.9039601756,
+   "unemployment": 5.0,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2008Q2",
+   "index": 1.717923297,
+   "unemployment": 5.333333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2008Q3",
+   "index": 1.423132479,
+   "unemployment": 6.0,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2008Q4",
+   "index": 0.8900151381,
+   "unemployment": 6.866666667,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2009Q1",
+   "index": 1.127108027,
+   "unemployment": 8.266666667,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2009Q2",
+   "index": 1.57260698,
+   "unemployment": 9.3,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2009Q3",
+   "index": 1.264147669,
+   "unemployment": 9.633333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2009Q4",
+   "index": 1.388563254,
+   "unemployment": 9.933333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2010Q1",
+   "index": 3.120708342,
+   "unemployment": 9.833333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2010Q2",
+   "index": 2.731362525,
+   "unemployment": 9.633333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2010Q3",
+   "index": 3.234830932,
+   "unemployment": 9.466666667,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2010Q4",
+   "index": 1.988827057,
+   "unemployment": 9.5,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2011Q1",
+   "index": 2.153366985,
+   "unemployment": 9.033333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2011Q2",
+   "index": 2.410451047,
+   "unemployment": 9.066666667,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2011Q3",
+   "index": 2.389509054,
+   "unemployment": 9.0,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2011Q4",
+   "index": 1.599884863,
+   "unemployment": 8.633333333,
+   "period": "2001-2011"
+  },
+  {
+   "quarter": "2012Q1",
+   "index": 1.287734354,
+   "unemployment": 8.266666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2012Q2",
+   "index": 1.460520059,
+   "unemployment": 8.2,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2012Q3",
+   "index": 1.123140643,
+   "unemployment": 8.033333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2012Q4",
+   "index": 1.012384188,
+   "unemployment": 7.8,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2013Q1",
+   "index": 0.7317600498,
+   "unemployment": 7.733333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2013Q2",
+   "index": 0.8254093956,
+   "unemployment": 7.533333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2013Q3",
+   "index": 1.134935098,
+   "unemployment": 7.233333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2013Q4",
+   "index": 0.6790617446,
+   "unemployment": 6.933333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2014Q1",
+   "index": 0.9215443922,
+   "unemployment": 6.666666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2014Q2",
+   "index": 0.890041433,
+   "unemployment": 6.2,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2014Q3",
+   "index": 1.143301568,
+   "unemployment": 6.066666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2014Q4",
+   "index": 0.993332623,
+   "unemployment": 5.7,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2015Q1",
+   "index": 0.9911756371,
+   "unemployment": 5.533333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2015Q2",
+   "index": 1.10675421,
+   "unemployment": 5.433333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2015Q3",
+   "index": 1.111723644,
+   "unemployment": 5.1,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2015Q4",
+   "index": 0.7517905813,
+   "unemployment": 5.033333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2016Q1",
+   "index": 0.8441604158,
+   "unemployment": 4.9,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2016Q2",
+   "index": 1.198419087,
+   "unemployment": 4.933333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2016Q3",
+   "index": 0.8588804412,
+   "unemployment": 4.9,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2016Q4",
+   "index": 0.5659602839,
+   "unemployment": 4.766666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2017Q1",
+   "index": 0.9691019951,
+   "unemployment": 4.566666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2017Q2",
+   "index": 1.158556659,
+   "unemployment": 4.366666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2017Q3",
+   "index": 0.8841216036,
+   "unemployment": 4.333333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2017Q4",
+   "index": 0.6839152361,
+   "unemployment": 4.166666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2018Q1",
+   "index": 1.279131301,
+   "unemployment": 4.033333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2018Q2",
+   "index": 1.045656472,
+   "unemployment": 3.933333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2018Q3",
+   "index": 0.9430074224,
+   "unemployment": 3.766666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2018Q4",
+   "index": 0.9794344881,
+   "unemployment": 3.833333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2019Q1",
+   "index": 1.286528265,
+   "unemployment": 3.866666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2019Q2",
+   "index": 1.088951893,
+   "unemployment": 3.633333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2019Q3",
+   "index": 0.9740146338,
+   "unemployment": 3.6,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2019Q4",
+   "index": 0.6604005137,
+   "unemployment": 3.6,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2020Q1",
+   "index": 0.9920394942,
+   "unemployment": 3.833333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2020Q2",
+   "index": 0.7675844474,
+   "unemployment": 13.0,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2020Q3",
+   "index": 0.7469142192,
+   "unemployment": 8.8,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2020Q4",
+   "index": 0.5127895517,
+   "unemployment": 6.766666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2021Q1",
+   "index": 0.5253559243,
+   "unemployment": 6.233333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2021Q2",
+   "index": 0.7635303624,
+   "unemployment": 5.933333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2021Q3",
+   "index": 1.223695819,
+   "unemployment": 5.066666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2021Q4",
+   "index": 1.081418484,
+   "unemployment": 4.166666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2022Q1",
+   "index": 1.268058656,
+   "unemployment": 3.866666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2022Q2",
+   "index": 1.007565193,
+   "unemployment": 3.633333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2022Q3",
+   "index": 1.14708694,
+   "unemployment": 3.533333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2022Q4",
+   "index": 0.8879453223,
+   "unemployment": 3.566666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2023Q1",
+   "index": 0.9207933193,
+   "unemployment": 3.533333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2023Q2",
+   "index": 0.812102006,
+   "unemployment": 3.533333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2023Q3",
+   "index": 0.9507955411,
+   "unemployment": 3.633333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2023Q4",
+   "index": 0.9467735671,
+   "unemployment": 3.8,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2024Q1",
+   "index": 1.117918975,
+   "unemployment": 3.833333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2024Q2",
+   "index": 0.8162784867,
+   "unemployment": 3.966666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2024Q3",
+   "index": 1.020609139,
+   "unemployment": 4.166666667,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2024Q4",
+   "index": 0.8922203041,
+   "unemployment": 4.133333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2025Q1",
+   "index": 1.204664528,
+   "unemployment": 4.133333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2025Q2",
+   "index": 1.685036284,
+   "unemployment": 4.2,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2025Q3",
+   "index": 1.321178888,
+   "unemployment": 4.333333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2025Q4",
+   "index": 0.8192786138,
+   "unemployment": 4.45,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2026Q1",
+   "index": 1.257780965,
+   "unemployment": 4.333333333,
+   "period": "2012-"
+  },
+  {
+   "quarter": "2026Q2",
+   "index": 1.870681048,
+   "unemployment": 4.266666667,
+   "period": "2012-"
+  }
+ ]
+}
