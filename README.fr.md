@@ -1,5 +1,7 @@
 # SANAD : plateforme de risque de crédit sur 795 262 prêts réels
 
+**[Ouvrir la page interactive](https://abdellahelkhamlichi.github.io/sanad-credit-risk-platform/)**
+
 SANAD estime la probabilité de défaut de prêts aux petites entreprises, en déduit les provisions IFRS 9 selon quatre scénarios
 économiques, puis vérifie chaque mois que le modèle tient encore. Les données sont publiques (Small Business Administration, États-Unis).
 

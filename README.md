@@ -1,5 +1,7 @@
 # SANAD: a credit risk platform on 795,262 real loans
 
+**[Open the interactive page](https://abdellahelkhamlichi.github.io/sanad-credit-risk-platform/)**
+
 SANAD scores small-business loans, turns scores into IFRS 9 expected credit losses under four economic scenarios, and
 checks every month whether the model still holds. It runs on public data from the US Small Business Administration.
 
