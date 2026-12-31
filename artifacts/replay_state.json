@@ -1,5 +1,5 @@
 {
- "next": "2025-11-30",
+ "next": "2025-12-31",
  "months": [
   {
    "scored_on": "2025-06-30",
@@ -233,6 +233,53 @@
     "ratio": 0.7680436214464457,
     "low": 0.7278202322278764,
     "high": 0.8099116248262912,
+    "status": "over-predicting"
+   }
+  },
+  {
+   "scored_on": "2025-11-30",
+   "month": "2025-12",
+   "loans": 293979,
+   "mean_pd": 0.014346589715735238,
+   "expected": 327.76024253360896,
+   "actual": 587,
+   "score_psi": 0.013901057926758623,
+   "score_status": "ok",
+   "worst_feature": "age_months",
+   "worst_psi": 0.05475142045187863,
+   "feature_psi": {
+    "age_months": 0.05475142045187863,
+    "log_amount": 0.003773234935665897,
+    "guarantee_pct": 0.013347283933616347,
+    "log_jobs": 0.0005337397076320424,
+    "franchise": 0.0004064812327778715,
+    "business_age": 0.010254929857801269,
+    "program": 0.015028738769164073,
+    "sector": 0.0016511850160403501
+   },
+   "out_of_range": {
+    "prime_change": 0.0,
+    "smr_sector": 0.15107881855506686,
+    "smr_state": 0.06299769711441974,
+    "smr_program": 0.0,
+    "smr_naics4": 0.0,
+    "smr_vintage": 0.0
+   },
+   "month_ae": {
+    "actual": 587,
+    "expected": 327.76024253360896,
+    "ratio": 1.7909432683550943,
+    "low": 1.6489735241318122,
+    "high": 1.9418662367197472,
+    "status": "under-predicting"
+   },
+   "data_gap": false,
+   "cumulative": {
+    "actual": 1951,
+    "expected": 2103.7010379681155,
+    "ratio": 0.927413147014652,
+    "low": 0.8867130460390809,
+    "high": 0.9694995765187386,
     "status": "over-predicting"
    }
   }
